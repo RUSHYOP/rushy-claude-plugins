@@ -3,7 +3,7 @@
 
 [[marketplace.sources]]
 name = "rushy"
-path = "/private/tmp/claude-501/s/693061669614/scratchpad/cf/mk"
+path = "/Users/admin/Codes-2/Agentic-setup"
 
 [[marketplace.sources]]
 name = "rushy-git"
@@ -11,39 +11,39 @@ git = "https://github.com/RUSHYOP/rushy-claude-plugins.git"
 
 [skills]
 paths = [
-  "/private/tmp/claude-501/s/693061669614/scratchpad/cf/mk/plugins/agent-tooling/skills",
-  "/private/tmp/claude-501/s/693061669614/scratchpad/cf/mk/plugins/android-skills/skills",
-  "/private/tmp/claude-501/s/693061669614/scratchpad/cf/mk/plugins/better-ux-quality/skills",
-  "/private/tmp/claude-501/s/693061669614/scratchpad/cf/mk/plugins/cybersecurity-core/skills",
-  "/private/tmp/claude-501/s/693061669614/scratchpad/cf/mk/plugins/design-collections/skills",
-  "/private/tmp/claude-501/s/693061669614/scratchpad/cf/mk/plugins/excalidraw-pages/skills",
-  "/private/tmp/claude-501/s/693061669614/scratchpad/cf/mk/plugins/ios-dev-skills/skills",
-  "/private/tmp/claude-501/s/693061669614/scratchpad/cf/mk/plugins/marketplace-ops/skills",
-  "/private/tmp/claude-501/s/693061669614/scratchpad/cf/mk/plugins/r3f/skills",
-  "/private/tmp/claude-501/s/693061669614/scratchpad/cf/mk/plugins/ramco-brain/skills",
-  "/private/tmp/claude-501/s/693061669614/scratchpad/cf/mk/plugins/react-native-skills/skills",
-  "/private/tmp/claude-501/s/693061669614/scratchpad/cf/mk/plugins/skill-doctor/skills",
-  "/private/tmp/claude-501/s/693061669614/scratchpad/cf/mk/plugins/swiftui-skills/skills",
-  "/private/tmp/claude-501/s/693061669614/scratchpad/cf/mk/plugins/vizuara/skills",
+  "/Users/admin/Codes-2/Agentic-setup/plugins/agent-tooling/skills",
+  "/Users/admin/Codes-2/Agentic-setup/plugins/android-skills/skills",
+  "/Users/admin/Codes-2/Agentic-setup/plugins/better-ux-quality/skills",
+  "/Users/admin/Codes-2/Agentic-setup/plugins/cybersecurity-core/skills",
+  "/Users/admin/Codes-2/Agentic-setup/plugins/design-collections/skills",
+  "/Users/admin/Codes-2/Agentic-setup/plugins/excalidraw-pages/skills",
+  "/Users/admin/Codes-2/Agentic-setup/plugins/ios-dev-skills/skills",
+  "/Users/admin/Codes-2/Agentic-setup/plugins/marketplace-ops/skills",
+  "/Users/admin/Codes-2/Agentic-setup/plugins/r3f/skills",
+  "/Users/admin/Codes-2/Agentic-setup/plugins/ramco-brain/skills",
+  "/Users/admin/Codes-2/Agentic-setup/plugins/react-native-skills/skills",
+  "/Users/admin/Codes-2/Agentic-setup/plugins/skill-doctor/skills",
+  "/Users/admin/Codes-2/Agentic-setup/plugins/swiftui-skills/skills",
+  "/Users/admin/Codes-2/Agentic-setup/plugins/vizuara/skills",
 ]
 
 [plugins]
 paths = [
-  "/private/tmp/claude-501/s/693061669614/scratchpad/cf/mk/plugins/agent-dashboard",
-  "/private/tmp/claude-501/s/693061669614/scratchpad/cf/mk/plugins/agent-tooling",
-  "/private/tmp/claude-501/s/693061669614/scratchpad/cf/mk/plugins/android-skills",
-  "/private/tmp/claude-501/s/693061669614/scratchpad/cf/mk/plugins/better-ux-quality",
-  "/private/tmp/claude-501/s/693061669614/scratchpad/cf/mk/plugins/cybersecurity-core",
-  "/private/tmp/claude-501/s/693061669614/scratchpad/cf/mk/plugins/design-collections",
-  "/private/tmp/claude-501/s/693061669614/scratchpad/cf/mk/plugins/excalidraw-pages",
-  "/private/tmp/claude-501/s/693061669614/scratchpad/cf/mk/plugins/ios-dev-skills",
-  "/private/tmp/claude-501/s/693061669614/scratchpad/cf/mk/plugins/marketplace-ops",
-  "/private/tmp/claude-501/s/693061669614/scratchpad/cf/mk/plugins/r3f",
-  "/private/tmp/claude-501/s/693061669614/scratchpad/cf/mk/plugins/ramco-brain",
-  "/private/tmp/claude-501/s/693061669614/scratchpad/cf/mk/plugins/react-native-skills",
-  "/private/tmp/claude-501/s/693061669614/scratchpad/cf/mk/plugins/skill-doctor",
-  "/private/tmp/claude-501/s/693061669614/scratchpad/cf/mk/plugins/swiftui-skills",
-  "/private/tmp/claude-501/s/693061669614/scratchpad/cf/mk/plugins/vizuara",
+  "/Users/admin/Codes-2/Agentic-setup/plugins/agent-dashboard",
+  "/Users/admin/Codes-2/Agentic-setup/plugins/agent-tooling",
+  "/Users/admin/Codes-2/Agentic-setup/plugins/android-skills",
+  "/Users/admin/Codes-2/Agentic-setup/plugins/better-ux-quality",
+  "/Users/admin/Codes-2/Agentic-setup/plugins/cybersecurity-core",
+  "/Users/admin/Codes-2/Agentic-setup/plugins/design-collections",
+  "/Users/admin/Codes-2/Agentic-setup/plugins/excalidraw-pages",
+  "/Users/admin/Codes-2/Agentic-setup/plugins/ios-dev-skills",
+  "/Users/admin/Codes-2/Agentic-setup/plugins/marketplace-ops",
+  "/Users/admin/Codes-2/Agentic-setup/plugins/r3f",
+  "/Users/admin/Codes-2/Agentic-setup/plugins/ramco-brain",
+  "/Users/admin/Codes-2/Agentic-setup/plugins/react-native-skills",
+  "/Users/admin/Codes-2/Agentic-setup/plugins/skill-doctor",
+  "/Users/admin/Codes-2/Agentic-setup/plugins/swiftui-skills",
+  "/Users/admin/Codes-2/Agentic-setup/plugins/vizuara",
 ]
 enabled = [
   "agent-dashboard",
@@ -54,7 +54,6 @@ enabled = [
   "chrome-devtools-mcp",
   "claude-md-management",
   "claude-mem",
-  "cloudflare",
   "cybersecurity-core",
   "design-collections",
   "differential-review",
