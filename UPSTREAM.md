@@ -13,6 +13,7 @@ Rebuild first-party list from `plugins/` with `./scripts/rebuild-marketplace.sh`
 | `chrome-devtools-mcp` | https://github.com/RUSHYOP/mirror-chromedevtools-chrome-devtools-mcp.git @main | https://github.com/ChromeDevTools/chrome-devtools-mcp.git |
 | `claude-md-management` | https://github.com/RUSHYOP/mirror-claude-plugins-official.git → `plugins/claude-md-management` @main | https://github.com/anthropics/claude-plugins-official.git |
 | `claude-mem` | https://github.com/RUSHYOP/mirror-claude-mem.git → `plugin` @main | https://github.com/thedotmack/claude-mem.git |
+| `cloudflare` | https://github.com/RUSHYOP/mirror-cloudflare-skills.git @main | https://github.com/cloudflare/skills.git |
 | `cybersecurity-skills` | https://github.com/RUSHYOP/mirror-anthropic-cybersecurity-skills.git @main | https://github.com/mukul975/Anthropic-Cybersecurity-Skills.git |
 | `differential-review` | https://github.com/RUSHYOP/mirror-trailofbits-skills.git → `plugins/differential-review` @main | https://github.com/trailofbits/skills.git |
 | `figma` | https://github.com/RUSHYOP/mirror-figma-mcp-server-guide.git @main | https://github.com/figma/mcp-server-guide.git |
